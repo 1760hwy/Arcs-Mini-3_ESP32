@@ -1,5 +1,7 @@
 # 从 ESP32-S3 刷机到聆思 Arcs Mini 3 开箱与 ADB 底层实测：小聆 AI 端云方案体验测评
 
+**中文** | [English](README_EN.md)
+
 最近参与了聆思（ListenAI）「小聆 AI」ESP32 固件体验活动，本文从开发者视角完整记录一下：**ESP32-S3 烧录配网体验 → Arcs Mini 3 开箱外观 → 通过 ADB / UAC 调试接口做的系统级底层实测 → 两者的客观对比与总结**。
 
 ---
